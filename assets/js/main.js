@@ -41,8 +41,7 @@ class MobilePortfolio {
      * Использует библиотеку GSAP для плавных 3D-анимаций с уменьшенной интенсивностью.
      */
     initCubeBgAnimation() {
-        // Проверяем, что библиотека GSAP загружена и есть элемент для анимации
-        if (!window.gsap || !document.querySelector('.pov')) return;
+        return;
         
         // Уменьшенное количество кубиков для более спокойной анимации
         const n = 10;

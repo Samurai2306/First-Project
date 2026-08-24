@@ -1588,17 +1588,10 @@ body {
 }
 
 /* ==== ENHANCED BACKGROUND ==== */
-.pov-bg {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    pointer-events: none;
-    overflow: hidden;
-    filter: blur(5px) brightness(0.5) saturate(0.65);
-    opacity: 0.4;
+.pov-bg,
+.projects-bg,
+.skills-bg {
+    display: none !important;
 }
 
 .pov {
@@ -4803,16 +4796,8 @@ select.form-input option {
 }
 
 .animated-gradient-text::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: var(--gradient-holographic);
-    opacity: 0;
-    animation: holographicShine 6s ease-in-out infinite;
-    pointer-events: none;
+    content: none;
+    display: none;
 }
 
 @keyframes textShine {
@@ -8261,10 +8246,9 @@ select.form-input option {
 
 /* Исправление z-index для всех страниц */
 .pov-bg,
-.projects-bg {
-    z-index: -1;
-    position: fixed;
-    pointer-events: none;
+.projects-bg,
+.skills-bg {
+    display: none !important;
 }
 
 /* Обеспечиваем правильное наложение слоев */
