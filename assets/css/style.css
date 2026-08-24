@@ -862,6 +862,22 @@ html.theme-dark .theme-toggle__icon--moon {
     animation: textShine 4s ease-in-out infinite alternate;
 }
 
+/* After letter-split, parent has no text — keep gradient only on letters */
+.animated-gradient-text.text-animation-container,
+.theme-light .animated-gradient-text.text-animation-container,
+.theme-dark .animated-gradient-text.text-animation-container {
+    background: none !important;
+    -webkit-text-fill-color: unset;
+    color: inherit;
+    animation: none !important;
+}
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: textShine 4s ease-in-out infinite alternate;
+}
+
 /* === Skills page theme adaptation === */
 
 /* Light theme skills timeline */
