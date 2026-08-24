@@ -706,20 +706,7 @@ class MobilePortfolio {
     }
 
     preloadCriticalImages() {
-        // Preload hero images or critical above-the-fold images
-        const criticalImages = [
-            'https://lh3.googleusercontent.com/d/1tlALYV2nTmjbcRR698tFnMvGpFJIZrFv',
-            'https://lh3.googleusercontent.com/d/1YO5FQmCcd2FVYltzqTRQr-I2vA2QSkmS',
-            'https://lh3.googleusercontent.com/d/1AIzxYqfKNARvlOwK9rx3teKUaEfr9bUi'
-        ];
-
-        criticalImages.forEach(src => {
-            const img = new Image();
-            img.src = src;
-            img.onerror = () => {
-                console.warn(`Failed to preload image: ${src}`);
-            };
-        });
+        // Gallery removed from contacts — no critical external images to preload
     }
     
     initImageOptimization() {
@@ -1077,7 +1064,6 @@ class MobilePortfolio {
     // Lazy Loading for Heavy Features
     initLazyLoading() {
         const lazyFeatures = [
-            { selector: '.three-js-container', load: () => this.initThreeJS() },
             { selector: '.particle-canvas', load: () => this.initParticleEffect() }
         ];
         

@@ -348,30 +348,37 @@ class ProjectsManager {
         
         if (!modal || !closeBtn) return;
         
-        // Close modal
-        closeBtn.addEventListener('click', () => {
+        const closeModal = () => {
             modal.style.display = 'none';
-        });
+            modal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        };
+
+        // Close modal
+        closeBtn.addEventListener('click', closeModal);
 
         // Close on outside click
         window.addEventListener('click', (e) => {
             if (e.target === modal) {
-                modal.style.display = 'none';
+                closeModal();
             }
         });
 
         // Close on escape key
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && modal.style.display === 'block') {
-                modal.style.display = 'none';
+                closeModal();
             }
         });
 
         // View details buttons
         document.addEventListener('click', (e) => {
-            if (e.target.classList.contains('view-details')) {
-                const projectId = parseInt(e.target.dataset.id);
-                this.openProjectModal(projectId);
+            const detailsBtn = e.target.closest('.view-details');
+            if (detailsBtn) {
+                const projectId = parseInt(detailsBtn.dataset.id, 10);
+                if (!Number.isNaN(projectId)) {
+                    this.openProjectModal(projectId);
+                }
             }
         });
     }

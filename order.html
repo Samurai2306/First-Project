@@ -57,16 +57,6 @@
         <!-- Navigation -->
         <nav class="neo-nav" aria-label="Основная навигация">
             <div class="nav-container">
-                <a href="index.html" class="neo-logo">
-                    <img src="https://lh3.googleusercontent.com/d/1e-zV7dZKgUXv96QRAvwxcUrQ7ADRSGei" alt="Глеб Чернов" style="height: 40px; width: auto;">
-                </a>
-                <ul class="neo-nav__list">
-                    <li class="neo-nav__item"><a href="index.html" class="neo-nav__link">Главная</a></li>
-                    <li class="neo-nav__item"><a href="skills.html" class="neo-nav__link">Навыки</a></li>
-                    <li class="neo-nav__item"><a href="projects.html" class="neo-nav__link">Проекты</a></li>
-                    <li class="neo-nav__item"><a href="order.html" class="neo-nav__link neo-nav__link--active">Заказать</a></li>
-                    <li class="neo-nav__item"><a href="contacts.html" class="neo-nav__link">Контакты</a></li>
-                </ul>
                 <!-- Кнопка переключения темы -->
                 <button class="theme-toggle" aria-label="Переключить тему">
                     <div class="theme-toggle__thumb">
@@ -78,6 +68,13 @@
                 <button class="mobile-menu-toggle" aria-label="Открыть меню">
                     <span>☰</span>
                 </button>
+                <ul class="neo-nav__list">
+                    <li class="neo-nav__item"><a href="index.html" class="neo-nav__link">Главная</a></li>
+                    <li class="neo-nav__item"><a href="skills.html" class="neo-nav__link">Навыки</a></li>
+                    <li class="neo-nav__item"><a href="projects.html" class="neo-nav__link">Проекты</a></li>
+                    <li class="neo-nav__item"><a href="order.html" class="neo-nav__link neo-nav__link--active">Заказать</a></li>
+                    <li class="neo-nav__item"><a href="contacts.html" class="neo-nav__link">Контакты</a></li>
+                </ul>
             </div>
         </nav>
 
@@ -305,28 +302,40 @@
         </section>
 
         <!-- Contacts Section -->
-        <section id="contacts" class="contacts-section">
+        <section id="contacts" class="contacts-section contacts-section--compact">
             <h2 class="section-title">Давайте создавать вместе</h2>
             <div class="contacts-grid">
-                <a href="https://t.me/mm0l0d0y" target="_blank" class="contact-card glass-button" target="_blank"
-                    rel="noopener">
-                    <img src="assets/icons/icons8-tg-1.svg" alt="Telegram" width="100%" height="100%">
-                    <small>@mm0l0d0y</small>
+                <a href="https://t.me/mm0l0d0y" target="_blank" class="contact-card magnetic" rel="noopener">
+                    <div class="contact-icon">
+                        <img src="assets/icons/icons8-tg-1.svg" alt="" width="48" height="48">
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>@mm0l0d0y</p>
+                    <span class="contact-action">Написать сообщение</span>
                 </a>
-                <a href="mailto:undertale2006rus@gmail.com" class="contact-card glass-button" target="_blank"
-                    rel="noopener">
-                    <img src="assets/icons/icons8-gmail-1.svg" alt="Gmail" width="100%" height="100%">
-                    <small>undertale2006rus@gmail.com</small>
+                <a href="https://github.com/Samurai2306" target="_blank" class="contact-card magnetic" rel="noopener">
+                    <div class="contact-icon">
+                        <img src="assets/icons/icons8-github-1.svg" alt="" width="48" height="48">
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>Samurai2306</p>
+                    <span class="contact-action">Посмотреть код</span>
                 </a>
-                <a href="https://github.com/Samurai2306" target="_blank" class="contact-card glass-button" target="_blank"
-                    rel="noopener">
-                    <img src="assets/icons/icons8-github-1.svg" alt="GitHub" width="100%" height="100%">
-                    <small>github.com/Samurai2306</small>
+                <a href="mailto:undertale2006rus@gmail.com" class="contact-card magnetic">
+                    <div class="contact-icon">
+                        <img src="assets/icons/icons8-gmail-1.svg" alt="" width="48" height="48">
+                    </div>
+                    <h3>Email</h3>
+                    <p>undertale2006rus@gmail.com</p>
+                    <span class="contact-action">Отправить письмо</span>
                 </a>
-                <a href="https://vk.com/glebnigger" target="_blank" class="contact-card glass-button" target="_blank"
-                    rel="noopener">
-                    <img src="assets/icons/icons8-vk-2.svg" alt="VK" width="100%" height="100%">
-                    <small>vk.com/glebnigger</small>
+                <a href="https://vk.com/glebnigger" target="_blank" class="contact-card magnetic" rel="noopener">
+                    <div class="contact-icon">
+                        <img src="assets/icons/icons8-vk-2.svg" alt="" width="48" height="48">
+                    </div>
+                    <h3>VKontakte</h3>
+                    <p>glebnigger</p>
+                    <span class="contact-action">Написать в VK</span>
                 </a>
             </div>
         </section>
