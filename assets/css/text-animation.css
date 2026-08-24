@@ -134,9 +134,11 @@
 }
 
 .text-animation-letter.state-3::before {
-    width: 0;
-    opacity: 0;
-    transition: width 0.15s ease, opacity 0.15s ease;
+    width: 0 !important;
+    height: 0 !important;
+    opacity: 0 !important;
+    box-shadow: none !important;
+    content: none;
 }
 
 /* ========================================================================

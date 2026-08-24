@@ -47,7 +47,8 @@
         z-index: -1;
         pointer-events: none;
         overflow: hidden;
-        filter: blur(2px) brightness(0.85) saturate(0.85);
+        filter: blur(5px) brightness(0.55) saturate(0.7);
+        opacity: 0.4;
     }
     /* projects-pov: Контейнер для размещения ленты кубиков */
     .projects-pov {
@@ -120,9 +121,9 @@
             <div class="tray">
                 <div class="die">
                     <div class="cube">
-                        <div class="face" style="font-size:35px"><</div>
-                        <div class="face" style="font-size:35px">PETS</div>
-                        <div class="face" style="font-size:35px">></div>
+                        <div class="face" aria-hidden="true"></div>
+                        <div class="face" aria-hidden="true"></div>
+                        <div class="face" aria-hidden="true"></div>
                     </div>
                 </div>
             </div>

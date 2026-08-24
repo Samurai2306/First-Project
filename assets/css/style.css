@@ -1597,9 +1597,8 @@ body {
     z-index: -1;
     pointer-events: none;
     overflow: hidden;
-    filter: blur(1px) brightness(0.7) saturate(0.75);
-    /* уменьшенная яркость */
-    opacity: 0.6;
+    filter: blur(5px) brightness(0.5) saturate(0.65);
+    opacity: 0.4;
 }
 
 .pov {
@@ -1647,16 +1646,17 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: var(--font-design);
-    font-weight: 900;
-    letter-spacing: -1px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    letter-spacing: 0.06em;
     backface-visibility: hidden;
     user-select: none;
-    text-shadow: 0 2px 16px var(--color-primary), 0 0 2px #000;
-    opacity: 0.6;
-    /* уменьшенная яркость */
-    font-size: 20px;
-    /* уменьшенный размер шрифта */
+    text-shadow: none;
+    color: var(--color-primary);
+    opacity: 0.22;
+    font-size: 0;
+    background: linear-gradient(135deg, rgba(139, 95, 191, 0.18), rgba(46, 230, 168, 0.06));
+    border: 1px solid rgba(139, 95, 191, 0.25);
 }
 
 @media (max-width: 600px) {
@@ -1664,12 +1664,9 @@ body {
         width: 120px;
     }
 
-    /* уменьшено с 180px */
     .face {
-        font-size: 16px !important;
+        font-size: 0 !important;
     }
-
-    /* уменьшено с 32px */
 }
 
 .glass-container {

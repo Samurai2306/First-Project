@@ -47,7 +47,7 @@
         z-index: -1;
         pointer-events: none;
         overflow: hidden;
-        filter: blur(2px) brightness(0.7) saturate(0.75); /* уменьшенная яркость */
+        filter: blur(5px) brightness(0.5) saturate(0.7);
     }
     /* skills-pov: Контейнер для размещения ленты кубиков */
     .skills-pov {
@@ -441,9 +441,9 @@
             <div class="tray">
                 <div class="die">
                     <div class="cube">
-                        <div class="face" style="font-size:35px"><</div>
-                        <div class="face" style="font-size:35px">STACK</div>
-                        <div class="face" style="font-size:35px">></div>
+                        <div class="face" aria-hidden="true"></div>
+                        <div class="face" aria-hidden="true"></div>
+                        <div class="face" aria-hidden="true"></div>
                     </div>
                 </div>
             </div>

@@ -99,6 +99,13 @@ class TextAnimation {
         const totalTime = this.calculateTotalAnimationTime();
         setTimeout(() => {
             this.isAnimating = false;
+            this.letters.forEach(letter => {
+                letter.classList.add('state-3');
+                letter.classList.remove('state-1', 'state-2');
+                letter.style.opacity = '1';
+                letter.style.transform = 'translateY(0) rotate(0deg)';
+                letter.style.filter = 'blur(0)';
+            });
         }, totalTime);
     }
 
