@@ -621,9 +621,8 @@ class MobilePortfolio {
     }
 
     formatExperienceLabel(years, months) {
-        if (months > 0) {
-            const yearWord = years === 0 ? '' : this.pluralizeYearsWord(years) + ' ';
-            return `${yearWord}${this.pluralizeMonthsWord(months)}`.trim();
+        if (years === 0) {
+            return this.pluralizeMonthsWord(months);
         }
         return this.pluralizeYearsWord(years) + ' опыта';
     }

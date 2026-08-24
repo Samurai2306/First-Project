@@ -8,10 +8,20 @@
  * ======================================================================== */
 
 .text-animation-container {
-    display: inline;
+    display: block;
+    width: 100%;
+    max-width: 100%;
     position: relative;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+h1.text-animation-container,
+h2.text-animation-container,
+.subtitle.text-animation-container,
+p.text-animation-container {
+    display: block;
+    width: 100%;
 }
 
 .text-animation-word {
